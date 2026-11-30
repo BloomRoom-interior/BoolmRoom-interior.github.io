@@ -1003,6 +1003,27 @@ footer p{
     line-height:1.8;
     letter-spacing:.04em;
 }
+/* Topic Content */
+
+.topic-content{
+    flex:1;
+    min-width:0;
+}
+
+.topic-content .topic-title{
+    display:block;
+    margin-bottom:6px;
+}
+
+/* Topic Description */
+
+.topic-description{
+    margin:0;
+    color:#777;
+    font-size:.88rem;
+    line-height:2;
+    letter-spacing:.03em;
+}
 
 /* NEW */
 
@@ -1212,5 +1233,11 @@ footer p{
     }
 
 }
+/* 年末年始休業のお知らせ（PC） */
 
-
+@media(min-width:769px){
+    .topic-description-holiday{
+        font-size:.88rem;
+        line-height:2;
+    }
+}
