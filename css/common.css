@@ -1,0 +1,287 @@
+/* ===================================
+   Bloom Room
+   common.css
+   共通設定・ヘッダー・フッター
+=================================== */
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Noto Sans JP",sans-serif;
+    color:#444;
+    background:#fff;
+    line-height:1.8;
+    overflow-x:hidden;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+/* Color */
+:root{
+    --main:#B59B6A;
+    --sub:#D8C7A5;
+    --bg:#F8F6F2;
+    --text:#444;
+    --text-light:#777;
+    --white:#fff;
+    --shadow:0 10px 35px rgba(0,0,0,.08);
+}
+
+/* Common */
+.container{
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+section{
+    padding:120px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title p{
+    color:var(--main);
+    letter-spacing:.25em;
+    font-size:.9rem;
+    margin-bottom:10px;
+}
+
+.section-title h2{
+    font-size:2.3rem;
+    font-weight:400;
+    color:var(--text);
+}
+
+/* Header */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+    transition:.4s;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(16px);
+}
+
+header.scrolled{
+    background:rgba(255,255,255,.95);
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+header .container{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+}
+
+.logo img{
+    width:90px;
+    height:auto;
+    display:block;
+    margin-top:1px;
+}
+
+/* Navigation */
+nav ul{
+    display:flex;
+    gap:45px;
+}
+
+nav a{
+    font-size:.95rem;
+    letter-spacing:.12em;
+    transition:.3s;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:2px;
+    background:var(--main);
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--main);
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:16px 42px;
+    border:1px solid var(--main);
+    color:var(--main);
+    border-radius:50px;
+    transition:.35s;
+    letter-spacing:.08em;
+}
+
+.btn:hover{
+    background:var(--main);
+    color:#fff;
+}
+
+/* Footer */
+footer{
+    background:#f4f1eb;
+    padding:70px 0 40px;
+    text-align:center;
+    margin-top:100px;
+}
+
+.footer-logo{
+    width:170px;
+    margin:0 auto 25px;
+    height:auto;
+    display:block;
+}
+
+.footer-nav{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+}
+
+.footer-nav a{
+    color:#666;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.footer-nav a:hover{
+    color:var(--main);
+}
+
+footer p{
+    color:#888;
+    font-size:.9rem;
+    line-height:1.8;
+}
+
+/* Page Top */
+.page-top{
+    position:fixed;
+    right:30px;
+    bottom:30px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:var(--main);
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+    z-index:999;
+}
+
+.page-top.show{
+    opacity:1;
+    visibility:visible;
+}
+
+/* Fade */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Loading */
+#loading{
+    position:fixed;
+    inset:0;
+    background:#f8f6f2;
+    z-index:99999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:opacity .8s ease,
+               visibility .8s ease;
+}
+
+#loading.hide{
+    opacity:0;
+    visibility:hidden;
+}
+
+.loading-inner{
+    text-align:center;
+}
+
+.loading-inner img{
+    width:170px;
+    margin:0 auto 35px;
+    animation:fadeUp 1.6s ease;
+}
+
+.loading-inner p{
+    color:#777;
+    letter-spacing:.12em;
+    animation:fadeUp 2s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* SNS links */
+.sns-links{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}

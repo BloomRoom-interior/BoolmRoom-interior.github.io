@@ -1,0 +1,1216 @@
+
+/* ===================================
+   Bloom Room
+   pages.css
+   各ページのデザイン
+=================================== */
+
+/* =========================
+   Hero
+========================= */
+
+.hero{
+    position:relative;
+    height:100vh;
+    min-height:700px;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Hero image */
+
+.hero-image{
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(
+        90deg,
+        rgba(255,255,255,.42) 0%,
+        rgba(255,255,255,.24) 35%,
+        rgba(255,255,255,.08) 70%,
+        rgba(255,255,255,0) 100%
+    ),
+    url("../images/hero.jpg")
+    center center / cover no-repeat;
+    z-index:0;
+}
+
+/* Hero text */
+
+.hero-text{
+    position:relative;
+    z-index:2;
+    width:700px;
+    max-width:520px;
+    margin-left:10%;
+    transform:translateY(25px);
+}
+
+/* Small title */
+
+.sub-title{
+    font-family:"Cormorant Garamond",serif;
+    color:#8f7952;
+    font-size:1.35rem;
+    letter-spacing:.18em;
+    margin-bottom:18px;
+    font-weight:500;
+}
+
+/* Main title */
+
+.hero h1{
+    font-size:3.8rem;
+    line-height:1.35;
+    margin:0 0 25px;
+    font-weight:600;
+    color:#333;
+    letter-spacing:.02em;
+    text-shadow:0 2px 6px rgba(255,255,255,.65);
+}
+
+/* Lead */
+
+.hero .lead{
+    font-size:1.08rem;
+    line-height:2;
+    margin-bottom:38px;
+    color:#444;
+    font-weight:400;
+    text-shadow:0 1px 4px rgba(255,255,255,.8);
+}
+
+/* Hero Button */
+
+.hero .btn{
+    display:inline-block;
+    padding:14px 36px;
+    border:1px solid #b59b6a;
+    border-radius:30px;
+    background:rgba(255,255,255,.85);
+    color:#555;
+    text-decoration:none;
+    font-size:.95rem;
+    letter-spacing:.05em;
+    transition:.3s;
+}
+
+.hero .btn:hover{
+    background:#b59b6a;
+    color:#fff;
+}
+
+/* ===================================
+   ABOUT
+=================================== */
+
+.about{
+    background:var(--bg);
+}
+
+.about-wrapper{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.about-image img{
+    border-radius:24px;
+    box-shadow:var(--shadow);
+}
+
+.about-text h2{
+    font-size:2.2rem;
+    color:#333;
+    margin-bottom:30px;
+    font-weight:500;
+}
+
+.about-text p{
+    color:var(--text-light);
+    margin-bottom:25px;
+    line-height:2.2;
+}
+
+.philosophy{
+    margin-top:50px;
+    padding:40px;
+    background:#fff;
+    border-left:5px solid var(--main);
+    border-radius:18px;
+    box-shadow:var(--shadow);
+}
+
+.philosophy h3{
+    color:var(--main);
+    margin-bottom:20px;
+    letter-spacing:.15em;
+}
+
+.philosophy p{
+    margin:0;
+    font-size:1.15rem;
+    color:#555;
+}
+
+/* ===================================
+   SERVICE
+=================================== */
+
+.service{
+    background:#fff;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+.service-card{
+    background:#fff;
+    padding:45px 35px;
+    border-radius:22px;
+    box-shadow:var(--shadow);
+    transition:.35s;
+    text-align:center;
+}
+
+.service-card:hover{
+    transform:translateY(-12px);
+}
+
+.service-card img{
+    width:70px;
+    margin:0 auto 25px;
+}
+
+.service-card h3{
+    color:var(--main);
+    font-size:1.35rem;
+    margin-bottom:18px;
+    font-weight:500;
+}
+
+.service-card p{
+    color:#777;
+    font-size:.97rem;
+    line-height:2;
+}
+
+/* ===================================
+   FLOW
+=================================== */
+
+.flow{
+    background:var(--bg);
+}
+
+.flow-list{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.flow-item{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:var(--shadow);
+}
+
+.flow-number{
+    width:60px;
+    height:60px;
+    margin:auto;
+    margin-bottom:20px;
+    border-radius:50%;
+    background:var(--main);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.flow-item h4{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.flow-item p{
+    color:#777;
+}
+
+/* ===================================
+   WORKS
+=================================== */
+
+.works{
+    background:var(--bg);
+}
+
+.works-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.work-card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.work-card:hover{
+    transform:translateY(-10px);
+}
+
+.work-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+    transition:transform .5s ease;
+}
+
+.work-content{
+    padding:28px;
+}
+
+.work-card:hover img{
+    transform:scale(1.08);
+}
+
+.work-content h3{
+    color:#333;
+    margin-bottom:15px;
+    font-size:1.3rem;
+}
+
+.work-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.work-category{
+    display:inline-block;
+    margin-top:18px;
+    padding:8px 18px;
+    background:#efe8df;
+    border-radius:30px;
+    color:#8c7563;
+    font-size:.85rem;
+}
+
+/* ===================================
+   CONTACT
+=================================== */
+
+.contact{
+    background:#fff;
+}
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:start;
+}
+
+.contact-info h2{
+    font-size:2rem;
+    color:#333;
+    margin-bottom:25px;
+}
+
+.contact-info p{
+    color:#555;
+    margin-bottom:20px;
+    line-height:2;
+}
+
+.contact-list{
+    margin-top:35px;
+}
+
+.contact-list li{
+    margin-bottom:15px;
+    color:#555;
+}
+
+.contact-form{
+    background:#fff;
+    padding:45px;
+    border-radius:24px;
+    box-shadow:var(--shadow);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:16px;
+    margin-bottom:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:1rem;
+    outline:none;
+    transition:.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:var(--main);
+}
+
+.contact-form textarea{
+    min-height:180px;
+    resize:vertical;
+}
+
+.contact-form button{
+    width:100%;
+    padding:16px;
+    background:var(--main);
+    color:#fff;
+    border:none;
+    border-radius:50px;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#9d8355;
+}
+
+.contact-copy{
+    max-width:680px;
+    margin:0 auto 65px;
+    text-align:center;
+    line-height:2.2;
+    letter-spacing:0.05em;
+    color:#666;
+    font-size:1.05rem;
+}
+
+.contact-copy p{
+    margin-bottom:28px;
+}
+
+.contact-copy p:last-child{
+    margin-bottom:0;
+}
+
+/* ===================================
+   COMPANY
+=================================== */
+
+.company{
+    background:var(--bg);
+}
+
+.company-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+}
+
+.company-table th{
+    width:220px;
+    background:#f2ede5;
+    color:#555;
+    text-align:left;
+    padding:22px;
+}
+
+.company-table td{
+    padding:22px;
+    border-bottom:1px solid #eee;
+}
+
+/* ===================================
+   MAP
+=================================== */
+
+.map{
+    margin-top:60px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+}
+
+.map iframe{
+    width:100%;
+    height:450px;
+    border:0;
+}
+
+/* Map adjustment */
+
+.map{
+    margin-top:50px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.map iframe{
+    display:block;
+    width:100%;
+    height:450px;
+}
+
+/* ===================================
+   CTA
+=================================== */
+
+.cta-text{
+    max-width:650px;
+    margin:0 auto 45px;
+    text-align:center;
+    line-height:2.2;
+    color:#666;
+    font-size:1.05rem;
+}
+
+/* ===================================
+   Paragraph & Typography Adjustment
+=================================== */
+
+/* 共通本文 */
+
+p{
+    line-height:2.15;
+    letter-spacing:0.03em;
+}
+
+/* 通常の段落 */
+
+section p{
+    line-height:2.15;
+}
+
+/* セクションタイトル */
+
+.section-title{
+    margin-bottom:65px;
+}
+
+.section-title p{
+    margin-bottom:14px;
+    line-height:1.6;
+    letter-spacing:0.25em;
+}
+
+.section-title h2{
+    line-height:1.5;
+    letter-spacing:0.08em;
+}
+
+/* ABOUT */
+
+.about-text h2{
+    line-height:1.6;
+    margin-bottom:28px;
+    letter-spacing:0.05em;
+}
+
+.about-text p{
+    line-height:2.25;
+    margin-bottom:28px;
+    letter-spacing:0.04em;
+}
+
+.about-text p:last-child{
+    margin-bottom:0;
+}
+
+/* Philosophy */
+
+.philosophy{
+    margin-top:45px;
+    padding:38px 40px;
+}
+
+.philosophy h3{
+    line-height:1.6;
+    margin-bottom:18px;
+}
+
+.philosophy p{
+    line-height:2;
+    letter-spacing:0.04em;
+}
+
+/* SERVICE */
+
+.service-card h3{
+    line-height:1.6;
+    margin-bottom:18px;
+}
+
+.service-card p{
+    line-height:2.1;
+    letter-spacing:0.03em;
+}
+
+/* FLOW */
+
+.flow-item h4{
+    line-height:1.6;
+    margin-bottom:16px;
+}
+
+.flow-item p{
+    line-height:2;
+    letter-spacing:0.03em;
+}
+
+/* WORKS */
+
+.work-content h3{
+    line-height:1.6;
+    margin-bottom:14px;
+}
+
+.work-content p{
+    line-height:2.05;
+    margin-bottom:18px;
+    letter-spacing:0.03em;
+}
+
+/* CONTACT */
+
+.contact-copy{
+    max-width:720px;
+    margin:0 auto 65px;
+    text-align:center;
+    line-height:2.3;
+    letter-spacing:0.05em;
+}
+
+.contact-info h2{
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.contact-info p{
+    line-height:2.15;
+    margin-bottom:24px;
+    letter-spacing:0.04em;
+}
+
+.contact-list li{
+    line-height:1.9;
+    margin-bottom:14px;
+}
+@media(min-width:769px){
+
+    .contact-copy{
+        margin-bottom:50px;
+    }
+
+    .contact-copy p{
+        margin-bottom:16px;
+    }
+
+    .contact-copy p:last-child{
+        margin-bottom:0;
+    }
+
+}
+
+/* COMPANY */
+
+.company-table th,
+.company-table td{
+    line-height:1.9;
+    letter-spacing:0.03em;
+}
+
+/* CTA */
+
+.cta-text{
+    max-width:650px;
+    margin:0 auto 45px;
+    text-align:center;
+    line-height:2.3;
+    letter-spacing:0.04em;
+}
+
+/* HERO */
+
+.hero .lead{
+    line-height:2.15;
+    letter-spacing:0.04em;
+}
+
+/* Footer */
+
+footer p{
+    line-height:1.9;
+}
+
+/* ===================================
+   Description Text
+=================================== */
+
+.description-list{
+    max-width:760px;
+    margin:0 auto;
+    padding:0;
+    list-style:none;
+}
+
+.description-list li{
+    position:relative;
+    padding-left:24px;
+    margin-bottom:22px;
+    color:#555;
+    font-size:1rem;
+    font-weight:400;
+    line-height:1.9;
+    letter-spacing:.03em;
+    text-align:left;
+}
+
+.description-list li::before{
+    content:"";
+    position:absolute;
+    left:2px;
+    top:.85em;
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#B59B6A;
+}
+
+.description-list li:last-child{
+    margin-bottom:0;
+}
+
+/* ===================================
+   FAQ
+=================================== */
+
+.faq-table{
+    width:100%;
+    max-width:850px;
+    margin:0 auto;
+    border-collapse:separate;
+    border-spacing:0 18px;
+}
+
+.faq-table tr{
+    background:#fff;
+}
+
+.faq-table th{
+    width:75px;
+    padding:24px 10px 24px 25px;
+    color:var(--main);
+    font-family:"Cormorant Garamond",serif;
+    font-size:1.35rem;
+    font-weight:500;
+    text-align:center;
+    vertical-align:top;
+    border-bottom:1px solid #eee;
+}
+
+.faq-table td{
+    padding:24px 30px 24px 20px;
+    color:#555;
+    font-size:1rem;
+    line-height:2;
+    letter-spacing:.03em;
+    vertical-align:top;
+    border-bottom:1px solid #eee;
+}
+
+/* ===================================
+   JOURNAL
+=================================== */
+
+.journal-intro{
+    background:#fff;
+}
+
+.journal-lead{
+    max-width:720px;
+    margin:0 auto;
+    text-align:center;
+    color:#666;
+    font-size:1.05rem;
+    line-height:2.3;
+    letter-spacing:.04em;
+}
+
+.journal{
+    background:var(--bg);
+}
+
+.journal-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+.journal-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.35s;
+}
+
+.journal-card:hover{
+    transform:translateY(-8px);
+}
+
+.journal-card a{
+    display:block;
+}
+
+.journal-image{
+    overflow:hidden;
+}
+
+.journal-image img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    transition:transform .5s ease;
+}
+
+.journal-card:hover .journal-image img{
+    transform:scale(1.05);
+}
+
+.journal-content{
+    padding:30px;
+}
+
+.journal-category{
+    color:var(--main);
+    font-family:"Cormorant Garamond",serif;
+    font-size:.95rem;
+    letter-spacing:.18em;
+    margin-bottom:12px;
+}
+
+.journal-content h3{
+    color:#333;
+    font-size:1.25rem;
+    line-height:1.7;
+    font-weight:500;
+    margin-bottom:18px;
+}
+
+.journal-content > p:not(.journal-category){
+    color:#666;
+    font-size:.95rem;
+    line-height:2;
+    letter-spacing:.03em;
+    margin-bottom:22px;
+}
+
+.journal-more{
+    display:inline-block;
+    color:var(--main);
+    font-family:"Cormorant Garamond",serif;
+    font-size:.9rem;
+    letter-spacing:.15em;
+    position:relative;
+    padding-bottom:5px;
+}
+
+.journal-more::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:1px;
+    background:var(--main);
+}
+
+/* ===================================
+   PAGE HERO
+=================================== */
+
+.page-hero{
+    position:relative;
+    width:100%;
+    margin-top:80px;
+}
+
+.page-hero > img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.page-hero .hero-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(
+        90deg,
+        rgba(255,255,255,.75) 0%,
+        rgba(255,255,255,.35) 40%,
+        rgba(255,255,255,0) 75%
+    );
+}
+
+.page-hero-text{
+    width:min(1100px,90%);
+    margin:0 auto;
+    padding-left:30px;
+}
+
+.page-hero-text p{
+    font-family:"Cormorant Garamond",serif;
+    color:#555;
+    font-size:1.1rem;
+    letter-spacing:.25em;
+    margin-bottom:12px;
+}
+
+.page-hero-text h1{
+    font-family:"Cormorant Garamond",serif;
+    color:#444;
+    font-size:3.6rem;
+    font-weight:400;
+    line-height:1.4;
+    margin:0;
+}
+
+/* ===================================
+   PAGE HERO
+   About / Service / Works / Journal 共通
+=================================== */
+
+.page-hero{
+    position:relative;
+    width:100%;
+    margin-top:80px;
+}
+
+.page-hero > img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.page-hero .hero-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(
+        90deg,
+        rgba(255,255,255,.75) 0%,
+        rgba(255,255,255,.35) 40%,
+        rgba(255,255,255,0) 75%
+    );
+}
+
+.page-hero .hero-text{
+    position:absolute;
+    left:8%;
+    top:50%;
+    transform:translateY(-50%);
+    text-align:left;
+    z-index:2;
+}
+
+.page-hero .hero-text .sub-title{
+    font-family:"Cormorant Garamond",serif;
+    font-size:3.2rem;
+    font-weight:600;
+    letter-spacing:.12em;
+    color:#333;
+    line-height:1.3;
+    margin-bottom:12px;
+}
+
+.page-hero .hero-text h1{
+    font-family:"Noto Sans JP",sans-serif;
+    font-size:1.15rem;
+    font-weight:400;
+    line-height:1.8;
+    letter-spacing:.08em;
+    color:#555;
+    margin:0;
+}
+
+/* ===================================
+   TOPICS
+=================================== */
+
+.topics{
+    background:#fff;
+}
+
+.topics-list{
+    max-width:850px;
+    margin:0 auto;
+    border-top:1px solid #e5dfd5;
+}
+
+.topic-item{
+    position:relative;
+    display:flex;
+    align-items:center;
+    min-height:78px;
+    padding:20px 15px;
+    border-bottom:1px solid #e5dfd5;
+    transition:.3s ease;
+}
+
+.topic-item:hover{
+    background:#faf8f4;
+}
+
+/* Date */
+
+.topic-date{
+    width:130px;
+    flex-shrink:0;
+    color:#9a8a70;
+    font-family:"Cormorant Garamond",serif;
+    font-size:1rem;
+    letter-spacing:.08em;
+}
+
+/* Title */
+
+.topic-title{
+    color:#555;
+    font-size:.98rem;
+    line-height:1.8;
+    letter-spacing:.04em;
+}
+
+/* NEW */
+
+.topic-new{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:20px;
+    padding:4px 12px;
+    border-radius:20px;
+    background:var(--main);
+    color:#fff;
+    font-family:"Cormorant Garamond",serif;
+    font-size:.78rem;
+    letter-spacing:.12em;
+    line-height:1;
+    animation:topicNewPulse 2s ease-in-out infinite;
+}
+
+/* NEW animation */
+
+@keyframes topicNewPulse{
+    0%{
+        opacity:1;
+        transform:scale(1);
+    }
+    50%{
+        opacity:.55;
+        transform:scale(1.08);
+    }
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* Journal display check */
+
+.journal.fade{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ===================================
+   TOPICS FINAL ADJUSTMENT
+=================================== */
+
+/* PC */
+
+@media(min-width:769px){
+
+    .topic-item{
+        display:grid;
+        grid-template-columns:130px minmax(0,1fr) auto;
+        align-items:center;
+    }
+
+    .topic-info{
+        display:contents;
+    }
+
+    .topic-date{
+        grid-column:1;
+    }
+
+    .topic-title{
+        grid-column:2;
+    }
+
+    .topic-new{
+        grid-column:3;
+        margin-left:20px;
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .topic-item{
+        display:grid;
+        grid-template-columns:auto 1fr;
+        align-items:center;
+        gap:8px 12px;
+        padding:18px 12px;
+    }
+
+    .topic-info{
+        display:contents;
+    }
+
+    .topic-date{
+        grid-column:1;
+        grid-row:1;
+        width:auto;
+        font-size:12px;
+        white-space:nowrap;
+    }
+
+    .topic-new{
+        grid-column:2;
+        grid-row:1;
+        justify-self:start;
+        margin:0;
+        font-size:10px;
+        padding:5px 11px;
+        white-space:nowrap;
+    }
+
+    .topic-title{
+        grid-column:1 / -1;
+        grid-row:2;
+        font-size:13px;
+        line-height:1.8;
+        min-width:0;
+        overflow-wrap:anywhere;
+    }
+
+    .topic-item:first-child{
+        border-top:1px solid #e5dfd5;
+    }
+
+}
+
+/* ===================================
+   TOPICS FINAL ADJUSTMENT
+=================================== */
+
+/* PC */
+
+@media(min-width:769px){
+
+    .topic-item{
+        display:grid;
+        grid-template-columns:130px auto auto;
+        justify-content:start;
+        align-items:center;
+    }
+
+    .topic-info{
+        display:contents;
+    }
+
+    .topic-date{
+        grid-column:1;
+        grid-row:1;
+    }
+
+    .topic-title{
+        grid-column:2;
+        grid-row:1;
+    }
+
+    .topic-new{
+        grid-column:3;
+        grid-row:1;
+        margin-left:12px;
+    }
+
+}
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .topic-item{
+        display:grid;
+        grid-template-columns:auto 1fr;
+        align-items:center;
+        gap:8px 12px;
+        padding:18px 12px;
+    }
+
+    .topic-info{
+        display:contents;
+    }
+
+    .topic-date{
+        grid-column:1;
+        grid-row:1;
+        width:auto;
+        font-size:12px;
+        white-space:nowrap;
+    }
+
+    .topic-new{
+        grid-column:2;
+        grid-row:1;
+        justify-self:start;
+        margin:0;
+        font-size:10px;
+        padding:5px 11px;
+        white-space:nowrap;
+    }
+
+    .topic-title{
+        grid-column:1 / -1;
+        grid-row:2;
+        font-size:13px;
+        line-height:1.8;
+        min-width:0;
+        overflow-wrap:anywhere;
+    }
+
+    .topic-item:first-child{
+        border-top:1px solid #e5dfd5;
+    }
+
+}
+
+

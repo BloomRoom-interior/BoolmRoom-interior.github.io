@@ -1,0 +1,9 @@
+/* ===================================
+   Bloom Room
+   style.css
+   CSS読み込み管理
+=================================== */
+
+@import url("common.css");
+@import url("pages.css");
+@import url("responsive.css");

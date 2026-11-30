@@ -1,0 +1,586 @@
+
+/* ===================================
+   Bloom Room
+   responsive.css
+   スマートフォン・タブレット対応
+=================================== */
+
+/* ===================================
+   TABLET
+=================================== */
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .about-wrapper,
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .flow-list{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .works-grid{
+        grid-template-columns:1fr;
+    }
+
+    .journal-grid{
+        grid-template-columns:1fr 1fr;
+        gap:25px;
+    }
+}
+
+/* ===================================
+   MOBILE
+=================================== */
+
+@media(max-width:768px){
+
+    header .container{
+        height:75px;
+    }
+
+    .logo img{
+        width:120px;
+    }
+
+    nav ul{
+        gap:18px;
+        font-size:.85rem;
+    }
+
+    .hero{
+        justify-content:center;
+        text-align:center;
+    }
+
+    .hero-text{
+        margin:0;
+        width:90%;
+    }
+
+    .hero h1{
+        font-size:2.3rem;
+    }
+
+    .page-hero{
+        height:420px;
+        margin-top:80px;
+    }
+
+    .hero-overlay h1{
+        font-size:3rem;
+    }
+
+    .hero-overlay .catch{
+        font-size:1.3rem;
+    }
+
+    .section-title h2{
+        font-size:1.8rem;
+    }
+
+    .flow-list{
+        grid-template-columns:1fr;
+    }
+
+    .company-table th,
+    .company-table td{
+        display:block;
+        width:100%;
+    }
+
+    .company-table th{
+        border-bottom:none;
+    }
+
+    section{
+        padding:80px 0;
+    }
+}
+
+/* ===================================
+   Mobile Typography
+=================================== */
+
+@media(max-width:768px){
+
+    p{
+        line-height:2;
+        letter-spacing:0.025em;
+    }
+
+    section p{
+        line-height:2;
+    }
+
+    .section-title{
+        margin-bottom:45px;
+    }
+
+    .section-title p{
+        line-height:1.6;
+        margin-bottom:10px;
+    }
+
+    .section-title h2{
+        line-height:1.5;
+        letter-spacing:0.05em;
+    }
+
+    .about-text h2{
+        font-size:1.8rem;
+        line-height:1.6;
+        margin-bottom:22px;
+    }
+
+    .about-text p{
+        line-height:2.1;
+        margin-bottom:22px;
+    }
+
+    .philosophy{
+        margin-top:35px;
+        padding:30px 25px;
+    }
+
+    .philosophy p{
+        font-size:1rem;
+        line-height:2;
+    }
+
+    .service-card p{
+        line-height:2;
+    }
+
+    .flow-item p{
+        line-height:2;
+    }
+
+    .work-content p{
+        line-height:2;
+    }
+
+    .contact-copy{
+        margin-bottom:45px;
+        line-height:2.1;
+        font-size:0.98rem;
+    }
+
+    .contact-info p{
+        line-height:2.05;
+    }
+
+    .cta-text{
+        line-height:2.1;
+        font-size:0.98rem;
+    }
+
+    .hero .lead{
+        line-height:2;
+        font-size:0.95rem;
+    }
+}
+
+/* ===================================
+   Description Text Mobile
+=================================== */
+
+@media(max-width:768px){
+
+    .description-list{
+        width:100%;
+    }
+
+    .description-list li{
+        padding-left:20px;
+        margin-bottom:18px;
+        font-size:.95rem;
+        line-height:2.1;
+        letter-spacing:.025em;
+    }
+
+    .description-list li::before{
+        left:1px;
+        width:5px;
+        height:5px;
+    }
+}
+
+/* ===================================
+   JOURNAL MOBILE
+=================================== */
+
+@media(max-width:900px){
+
+    .journal-grid{
+        grid-template-columns:1fr 1fr;
+        gap:25px;
+    }
+}
+
+@media(max-width:768px){
+
+    .journal-lead{
+        font-size:.98rem;
+        line-height:2.1;
+    }
+
+    .journal-grid{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .journal-image img{
+        height:220px;
+    }
+
+    .journal-content{
+        padding:25px;
+    }
+
+    .journal-content h3{
+        font-size:1.15rem;
+        line-height:1.7;
+    }
+
+    .journal-content > p:not(.journal-category){
+        font-size:.93rem;
+        line-height:2;
+    }
+}
+
+/* ===================================
+   TOPICS MOBILE
+=================================== */
+
+@media(max-width:768px){
+
+    .topics-list{
+        width:100%;
+    }
+
+    .topic-item{
+        align-items:flex-start;
+        flex-wrap:wrap;
+        padding:18px 10px;
+    }
+
+    .topic-date{
+        width:110px;
+        font-size:.9rem;
+    }
+
+    .topic-title{
+        flex:1;
+        font-size:.92rem;
+        line-height:1.8;
+    }
+
+    .topic-new{
+        margin-left:110px;
+        margin-top:8px;
+        font-size:.72rem;
+        padding:5px 11px;
+    }
+}
+
+/* ===================================
+   MOBILE FULLSCREEN MENU
+=================================== */
+
+/* PCではメニューボタンを隠す */
+
+.menu-toggle{
+    display:none;
+}
+
+/* スマートフォン */
+
+@media(max-width:768px){
+
+    header{
+        z-index:1000;
+    }
+
+    header .container{
+        height:75px;
+        padding:0 22px;
+        position:relative;
+    }
+
+    .logo img{
+        width:90px;
+    }
+
+    /* 三本線ボタン */
+
+    .menu-toggle{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap:6px;
+        width:44px;
+        height:44px;
+        padding:0;
+        border:none;
+        background:transparent;
+        cursor:pointer;
+        z-index:1002;
+    }
+
+    .menu-toggle span{
+        display:block;
+        width:26px;
+        height:2px;
+        background:#8f7952;
+        transition:.3s ease;
+    }
+
+    /* 開いたときの三本線 */
+
+    .menu-toggle.active span:nth-child(1){
+        transform:translateY(8px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2){
+        opacity:0;
+    }
+
+    .menu-toggle.active span:nth-child(3){
+        transform:translateY(-8px) rotate(-45deg);
+    }
+
+    /* 全画面メニュー */
+
+    #global-nav{
+        display:none;
+        position:fixed;
+        inset:0;
+        width:100%;
+        height:100vh;
+        height:100dvh;
+        background:rgba(248,246,242,.98);
+        justify-content:center;
+        align-items:center;
+        z-index:1001;
+    }
+
+    #global-nav.open{
+        display:flex;
+    }
+
+    #global-nav ul{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:35px;
+        padding:0;
+        margin:0;
+        list-style:none;
+    }
+
+    #global-nav a{
+        display:inline-block;
+        color:#555;
+        font-family:"Cormorant Garamond",serif;
+        font-size:1.5rem;
+        letter-spacing:.18em;
+        text-decoration:none;
+    }
+
+    #global-nav a::after{
+        bottom:-8px;
+    }
+}
+
+/* ===================================
+   TOPICS スマホ表示調整
+=================================== */
+
+@media screen and (max-width:768px){
+
+    .topics-list{
+        width:100%;
+    }
+
+    .topic-item{
+        display:grid;
+        grid-template-columns:90px 1fr auto;
+        align-items:center;
+        gap:10px;
+        padding:18px 12px;
+    }
+
+    .topic-date{
+        font-size:12px;
+        white-space:nowrap;
+    }
+
+    .topic-title{
+        font-size:13px;
+        line-height:1.8;
+        min-width:0;
+        overflow-wrap:anywhere;
+    }
+
+    .topic-new{
+        font-size:10px;
+        white-space:nowrap;
+    }
+}
+/* ===================================
+   PC・スマホ 改行切り替え
+=================================== */
+
+/* PC表示 */
+.sp-only{
+    display:none;
+}
+
+.pc-only{
+    display:inline;
+}
+
+/* スマホ表示 */
+@media(max-width:768px){
+
+    .pc-only{
+        display:none;
+    }
+
+    .sp-only{
+        display:inline;
+    }
+
+}
+/* ===================================
+   ABOUT ごあいさつ PC表示調整
+=================================== */
+
+@media(min-width:901px){
+
+    .greeting-wrapper{
+        grid-template-columns:0.75fr 1.45fr;
+        gap:50px;
+    }
+
+    .greeting-wrapper .about-text{
+        min-width:0;
+        width:auto;
+    }
+
+}
+
+/* ===================================
+   SERVICE PC layout adjustment
+=================================== */
+
+@media(min-width:901px){
+
+    /* Service Cards */
+    .service-grid{
+        gap:20px;
+    }
+
+    .service-grid .service-card{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    .service-grid .service-card p{
+        font-size:.88rem;
+        letter-spacing:.01em;
+    }
+
+    /* FLOW */
+    .flow-list .flow-item{
+        padding-left:18px;
+        padding-right:18px;
+    }
+
+}
+
+/* ===================================
+   SERVICE Smartphone layout adjustment
+=================================== */
+
+@media(max-width:768px){
+
+    /* Interior Coordination */
+    .service-grid .service-card{
+        padding-left:15px;
+        padding-right:15px;
+    }
+
+    /* FAQ */
+    .faq-table{
+        width:100%;
+    }
+
+    .faq-table th{
+        width:45px;
+        padding:18px 3px;
+    }
+
+    .faq-table td{
+        padding:18px 12px;
+        font-size:.9rem;
+        letter-spacing:.01em;
+    }
+
+}
+/* ===================================
+   SERVICE
+   Interior Coordination スマホ調整
+=================================== */
+
+@media(max-width:768px){
+
+    .service-grid .service-card:nth-child(5) p{
+        font-size:.88rem;
+        letter-spacing:.01em;
+    }
+
+}
+/* ===================================
+   Journal TOPICS - Smartphone
+=================================== */
+
+@media(max-width:768px){
+
+    .topics-list{
+        border-top:none;
+    }
+
+    .topic-item{
+        display:flex;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .topic-item:first-child{
+        border-top:1px solid #e5dfd5;
+    }
+
+    .topic-item.new .topic-info{
+        display:flex;
+        align-items:center;
+        gap:12px;
+    }
+
+    .topic-item.new .topic-new{
+        margin-left:0;
+    }
+
+}
